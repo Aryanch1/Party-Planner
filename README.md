@@ -7,3 +7,5 @@ Plans a small party end to end: a theme that fits the occasion, a simple food an
 Run `/party-planner` followed by the occasion, guest count and budget — or just say "Plan a small party for me".
 
 Created by Aryanmouli Cherupalli.
+
+A Claude skill by Aryanmouli Cherupalli.
